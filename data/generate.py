@@ -202,7 +202,7 @@ def build(n: int = 600, golden: int = 200) -> None:
         _write_jsonl(OUT / f"{split}_quirks.jsonl", metas[sl])
 
     with (OUT / "land_records.csv").open("w", newline="", encoding="utf-8") as fh:
-        w = csv.writer(fh)
+        w = csv.writer(fh, lineterminator="\n")  # same bytes on Windows, Mac and Linux
         w.writerow(["survey_number", "village", "district", "owner_name", "extent_acres", "classification", "mutation_status", "last_updated"])
         for _ in range(300):
             w.writerow([f"{s.rng.randint(11, 499)}/{s.pick(['A', 'B', '1', '2'])}", s.pick(VILLAGES), s.pick(DISTRICTS), s.name(),
@@ -213,7 +213,7 @@ def build(n: int = 600, golden: int = 200) -> None:
 
 
 def _write_jsonl(path: Path, rows: list[dict]) -> None:
-    with path.open("w", encoding="utf-8") as fh:
+    with path.open("w", encoding="utf-8", newline="\n") as fh:  # LF on every OS
         for r in rows:
             fh.write(json.dumps(r, ensure_ascii=False) + "\n")
 
