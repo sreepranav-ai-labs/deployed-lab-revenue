@@ -1,0 +1,400 @@
+{"grievance_id": "GRV-00001", "quirks": ["two_issues", "code_mixed", "ocr_noise"]}
+{"grievance_id": "GRV-00002", "quirks": []}
+{"grievance_id": "GRV-00003", "quirks": []}
+{"grievance_id": "GRV-00004", "quirks": ["pii_phone", "ocr_noise"]}
+{"grievance_id": "GRV-00005", "quirks": []}
+{"grievance_id": "GRV-00006", "quirks": ["resubmission"]}
+{"grievance_id": "GRV-00007", "quirks": []}
+{"grievance_id": "GRV-00008", "quirks": ["high_priority_cue"]}
+{"grievance_id": "GRV-00009", "quirks": ["ocr_noise"]}
+{"grievance_id": "GRV-00010", "quirks": []}
+{"grievance_id": "GRV-00011", "quirks": []}
+{"grievance_id": "GRV-00012", "quirks": ["pii_id"]}
+{"grievance_id": "GRV-00013", "quirks": ["pii_phone"]}
+{"grievance_id": "GRV-00014", "quirks": ["two_issues"]}
+{"grievance_id": "GRV-00015", "quirks": ["pii_phone"]}
+{"grievance_id": "GRV-00016", "quirks": ["pii_id"]}
+{"grievance_id": "GRV-00017", "quirks": []}
+{"grievance_id": "GRV-00018", "quirks": []}
+{"grievance_id": "GRV-00019", "quirks": []}
+{"grievance_id": "GRV-00020", "quirks": ["code_mixed", "pii_id"]}
+{"grievance_id": "GRV-00021", "quirks": []}
+{"grievance_id": "GRV-00022", "quirks": []}
+{"grievance_id": "GRV-00023", "quirks": ["pii_id"]}
+{"grievance_id": "GRV-00024", "quirks": ["ocr_noise"]}
+{"grievance_id": "GRV-00025", "quirks": ["two_issues"]}
+{"grievance_id": "GRV-00026", "quirks": []}
+{"grievance_id": "GRV-00027", "quirks": ["two_issues", "code_mixed"]}
+{"grievance_id": "GRV-00028", "quirks": ["two_issues", "code_mixed", "resubmission"]}
+{"grievance_id": "GRV-00029", "quirks": ["high_priority_cue"]}
+{"grievance_id": "GRV-00030", "quirks": ["high_priority_cue"]}
+{"grievance_id": "GRV-00031", "quirks": []}
+{"grievance_id": "GRV-00032", "quirks": []}
+{"grievance_id": "GRV-00033", "quirks": []}
+{"grievance_id": "GRV-00034", "quirks": ["code_mixed"]}
+{"grievance_id": "GRV-00035", "quirks": ["two_issues", "pii_phone"]}
+{"grievance_id": "GRV-00036", "quirks": []}
+{"grievance_id": "GRV-00037", "quirks": ["pii_phone"]}
+{"grievance_id": "GRV-00038", "quirks": []}
+{"grievance_id": "GRV-00039", "quirks": ["two_issues"]}
+{"grievance_id": "GRV-00040", "quirks": ["ocr_noise"]}
+{"grievance_id": "GRV-00041", "quirks": []}
+{"grievance_id": "GRV-00042", "quirks": ["pii_id"]}
+{"grievance_id": "GRV-00043", "quirks": ["code_mixed", "ocr_noise"]}
+{"grievance_id": "GRV-00044", "quirks": []}
+{"grievance_id": "GRV-00045", "quirks": []}
+{"grievance_id": "GRV-00046", "quirks": []}
+{"grievance_id": "GRV-00047", "quirks": []}
+{"grievance_id": "GRV-00048", "quirks": ["ocr_noise"]}
+{"grievance_id": "GRV-00049", "quirks": ["high_priority_cue"]}
+{"grievance_id": "GRV-00050", "quirks": ["high_priority_cue", "pii_phone", "ocr_noise"]}
+{"grievance_id": "GRV-00051", "quirks": ["ocr_noise"]}
+{"grievance_id": "GRV-00052", "quirks": []}
+{"grievance_id": "GRV-00053", "quirks": ["high_priority_cue", "two_issues", "code_mixed"]}
+{"grievance_id": "GRV-00054", "quirks": ["code_mixed"]}
+{"grievance_id": "GRV-00055", "quirks": ["two_issues"]}
+{"grievance_id": "GRV-00056", "quirks": ["code_mixed"]}
+{"grievance_id": "GRV-00057", "quirks": []}
+{"grievance_id": "GRV-00058", "quirks": []}
+{"grievance_id": "GRV-00059", "quirks": ["two_issues"]}
+{"grievance_id": "GRV-00060", "quirks": []}
+{"grievance_id": "GRV-00061", "quirks": []}
+{"grievance_id": "GRV-00062", "quirks": ["resubmission"]}
+{"grievance_id": "GRV-00063", "quirks": ["two_issues"]}
+{"grievance_id": "GRV-00064", "quirks": ["code_mixed"]}
+{"grievance_id": "GRV-00065", "quirks": ["pii_id"]}
+{"grievance_id": "GRV-00066", "quirks": ["ocr_noise"]}
+{"grievance_id": "GRV-00067", "quirks": ["code_mixed"]}
+{"grievance_id": "GRV-00068", "quirks": ["high_priority_cue", "code_mixed", "ocr_noise"]}
+{"grievance_id": "GRV-00069", "quirks": ["high_priority_cue", "ocr_noise"]}
+{"grievance_id": "GRV-00070", "quirks": ["pii_phone", "ocr_noise"]}
+{"grievance_id": "GRV-00071", "quirks": ["pii_phone"]}
+{"grievance_id": "GRV-00072", "quirks": ["two_issues", "pii_phone"]}
+{"grievance_id": "GRV-00073", "quirks": []}
+{"grievance_id": "GRV-00074", "quirks": []}
+{"grievance_id": "GRV-00075", "quirks": ["pii_phone"]}
+{"grievance_id": "GRV-00076", "quirks": []}
+{"grievance_id": "GRV-00077", "quirks": ["pii_id"]}
+{"grievance_id": "GRV-00078", "quirks": []}
+{"grievance_id": "GRV-00079", "quirks": ["ocr_noise"]}
+{"grievance_id": "GRV-00080", "quirks": []}
+{"grievance_id": "GRV-00081", "quirks": ["ocr_noise"]}
+{"grievance_id": "GRV-00082", "quirks": ["two_issues"]}
+{"grievance_id": "GRV-00083", "quirks": []}
+{"grievance_id": "GRV-00084", "quirks": ["ocr_noise"]}
+{"grievance_id": "GRV-00085", "quirks": []}
+{"grievance_id": "GRV-00086", "quirks": ["resubmission"]}
+{"grievance_id": "GRV-00087", "quirks": []}
+{"grievance_id": "GRV-00088", "quirks": []}
+{"grievance_id": "GRV-00089", "quirks": ["code_mixed", "ocr_noise"]}
+{"grievance_id": "GRV-00090", "quirks": []}
+{"grievance_id": "GRV-00091", "quirks": []}
+{"grievance_id": "GRV-00092", "quirks": []}
+{"grievance_id": "GRV-00093", "quirks": ["pii_phone"]}
+{"grievance_id": "GRV-00094", "quirks": ["pii_id"]}
+{"grievance_id": "GRV-00095", "quirks": ["high_priority_cue", "pii_phone"]}
+{"grievance_id": "GRV-00096", "quirks": ["two_issues"]}
+{"grievance_id": "GRV-00097", "quirks": ["high_priority_cue"]}
+{"grievance_id": "GRV-00098", "quirks": ["two_issues"]}
+{"grievance_id": "GRV-00099", "quirks": []}
+{"grievance_id": "GRV-00100", "quirks": ["code_mixed", "pii_phone"]}
+{"grievance_id": "GRV-00101", "quirks": []}
+{"grievance_id": "GRV-00102", "quirks": ["high_priority_cue"]}
+{"grievance_id": "GRV-00103", "quirks": []}
+{"grievance_id": "GRV-00104", "quirks": ["high_priority_cue", "ocr_noise"]}
+{"grievance_id": "GRV-00105", "quirks": ["high_priority_cue", "ocr_noise", "resubmission"]}
+{"grievance_id": "GRV-00106", "quirks": []}
+{"grievance_id": "GRV-00107", "quirks": ["pii_phone"]}
+{"grievance_id": "GRV-00108", "quirks": ["ocr_noise"]}
+{"grievance_id": "GRV-00109", "quirks": []}
+{"grievance_id": "GRV-00110", "quirks": []}
+{"grievance_id": "GRV-00111", "quirks": ["two_issues", "code_mixed", "pii_phone", "ocr_noise"]}
+{"grievance_id": "GRV-00112", "quirks": ["ocr_noise"]}
+{"grievance_id": "GRV-00113", "quirks": ["high_priority_cue"]}
+{"grievance_id": "GRV-00114", "quirks": ["pii_phone"]}
+{"grievance_id": "GRV-00115", "quirks": ["high_priority_cue"]}
+{"grievance_id": "GRV-00116", "quirks": []}
+{"grievance_id": "GRV-00117", "quirks": ["code_mixed", "ocr_noise"]}
+{"grievance_id": "GRV-00118", "quirks": []}
+{"grievance_id": "GRV-00119", "quirks": ["code_mixed"]}
+{"grievance_id": "GRV-00120", "quirks": ["ocr_noise"]}
+{"grievance_id": "GRV-00121", "quirks": []}
+{"grievance_id": "GRV-00122", "quirks": ["high_priority_cue", "pii_id"]}
+{"grievance_id": "GRV-00123", "quirks": ["high_priority_cue", "pii_id", "resubmission"]}
+{"grievance_id": "GRV-00124", "quirks": []}
+{"grievance_id": "GRV-00125", "quirks": ["pii_phone"]}
+{"grievance_id": "GRV-00126", "quirks": []}
+{"grievance_id": "GRV-00127", "quirks": []}
+{"grievance_id": "GRV-00128", "quirks": []}
+{"grievance_id": "GRV-00129", "quirks": []}
+{"grievance_id": "GRV-00130", "quirks": ["pii_id", "ocr_noise"]}
+{"grievance_id": "GRV-00131", "quirks": []}
+{"grievance_id": "GRV-00132", "quirks": ["high_priority_cue"]}
+{"grievance_id": "GRV-00133", "quirks": ["ocr_noise"]}
+{"grievance_id": "GRV-00134", "quirks": []}
+{"grievance_id": "GRV-00135", "quirks": ["high_priority_cue"]}
+{"grievance_id": "GRV-00136", "quirks": []}
+{"grievance_id": "GRV-00137", "quirks": ["pii_phone"]}
+{"grievance_id": "GRV-00138", "quirks": []}
+{"grievance_id": "GRV-00139", "quirks": []}
+{"grievance_id": "GRV-00140", "quirks": ["pii_id"]}
+{"grievance_id": "GRV-00141", "quirks": []}
+{"grievance_id": "GRV-00142", "quirks": []}
+{"grievance_id": "GRV-00143", "quirks": []}
+{"grievance_id": "GRV-00144", "quirks": []}
+{"grievance_id": "GRV-00145", "quirks": []}
+{"grievance_id": "GRV-00146", "quirks": []}
+{"grievance_id": "GRV-00147", "quirks": ["resubmission"]}
+{"grievance_id": "GRV-00148", "quirks": []}
+{"grievance_id": "GRV-00149", "quirks": []}
+{"grievance_id": "GRV-00150", "quirks": []}
+{"grievance_id": "GRV-00151", "quirks": ["code_mixed"]}
+{"grievance_id": "GRV-00152", "quirks": []}
+{"grievance_id": "GRV-00153", "quirks": []}
+{"grievance_id": "GRV-00154", "quirks": ["high_priority_cue", "ocr_noise"]}
+{"grievance_id": "GRV-00155", "quirks": ["high_priority_cue", "ocr_noise", "resubmission"]}
+{"grievance_id": "GRV-00156", "quirks": ["pii_id"]}
+{"grievance_id": "GRV-00157", "quirks": ["pii_id", "resubmission"]}
+{"grievance_id": "GRV-00158", "quirks": []}
+{"grievance_id": "GRV-00159", "quirks": ["code_mixed"]}
+{"grievance_id": "GRV-00160", "quirks": ["ocr_noise"]}
+{"grievance_id": "GRV-00161", "quirks": ["pii_phone"]}
+{"grievance_id": "GRV-00162", "quirks": ["pii_phone"]}
+{"grievance_id": "GRV-00163", "quirks": []}
+{"grievance_id": "GRV-00164", "quirks": []}
+{"grievance_id": "GRV-00165", "quirks": []}
+{"grievance_id": "GRV-00166", "quirks": ["pii_id", "ocr_noise"]}
+{"grievance_id": "GRV-00167", "quirks": ["pii_id"]}
+{"grievance_id": "GRV-00168", "quirks": ["code_mixed"]}
+{"grievance_id": "GRV-00169", "quirks": []}
+{"grievance_id": "GRV-00170", "quirks": ["resubmission"]}
+{"grievance_id": "GRV-00171", "quirks": ["high_priority_cue", "ocr_noise"]}
+{"grievance_id": "GRV-00172", "quirks": []}
+{"grievance_id": "GRV-00173", "quirks": ["two_issues"]}
+{"grievance_id": "GRV-00174", "quirks": ["high_priority_cue"]}
+{"grievance_id": "GRV-00175", "quirks": []}
+{"grievance_id": "GRV-00176", "quirks": []}
+{"grievance_id": "GRV-00177", "quirks": ["high_priority_cue"]}
+{"grievance_id": "GRV-00178", "quirks": ["code_mixed"]}
+{"grievance_id": "GRV-00179", "quirks": ["ocr_noise"]}
+{"grievance_id": "GRV-00180", "quirks": ["high_priority_cue"]}
+{"grievance_id": "GRV-00181", "quirks": ["high_priority_cue"]}
+{"grievance_id": "GRV-00182", "quirks": ["code_mixed"]}
+{"grievance_id": "GRV-00183", "quirks": ["high_priority_cue", "pii_id"]}
+{"grievance_id": "GRV-00184", "quirks": []}
+{"grievance_id": "GRV-00185", "quirks": ["high_priority_cue", "two_issues"]}
+{"grievance_id": "GRV-00186", "quirks": ["high_priority_cue"]}
+{"grievance_id": "GRV-00187", "quirks": []}
+{"grievance_id": "GRV-00188", "quirks": ["code_mixed"]}
+{"grievance_id": "GRV-00189", "quirks": ["ocr_noise"]}
+{"grievance_id": "GRV-00190", "quirks": []}
+{"grievance_id": "GRV-00191", "quirks": ["two_issues", "code_mixed", "pii_phone"]}
+{"grievance_id": "GRV-00192", "quirks": ["high_priority_cue", "pii_id"]}
+{"grievance_id": "GRV-00193", "quirks": ["high_priority_cue", "code_mixed"]}
+{"grievance_id": "GRV-00194", "quirks": ["pii_id"]}
+{"grievance_id": "GRV-00195", "quirks": ["two_issues"]}
+{"grievance_id": "GRV-00196", "quirks": []}
+{"grievance_id": "GRV-00197", "quirks": []}
+{"grievance_id": "GRV-00198", "quirks": ["two_issues"]}
+{"grievance_id": "GRV-00199", "quirks": []}
+{"grievance_id": "GRV-00200", "quirks": ["ocr_noise"]}
+{"grievance_id": "GRV-00201", "quirks": ["two_issues"]}
+{"grievance_id": "GRV-00202", "quirks": ["high_priority_cue", "ocr_noise"]}
+{"grievance_id": "GRV-00203", "quirks": []}
+{"grievance_id": "GRV-00204", "quirks": []}
+{"grievance_id": "GRV-00205", "quirks": []}
+{"grievance_id": "GRV-00206", "quirks": []}
+{"grievance_id": "GRV-00207", "quirks": ["ocr_noise"]}
+{"grievance_id": "GRV-00208", "quirks": ["pii_id"]}
+{"grievance_id": "GRV-00209", "quirks": ["pii_id", "resubmission"]}
+{"grievance_id": "GRV-00210", "quirks": []}
+{"grievance_id": "GRV-00211", "quirks": ["pii_id", "ocr_noise"]}
+{"grievance_id": "GRV-00212", "quirks": ["high_priority_cue"]}
+{"grievance_id": "GRV-00213", "quirks": ["ocr_noise"]}
+{"grievance_id": "GRV-00214", "quirks": []}
+{"grievance_id": "GRV-00215", "quirks": ["code_mixed"]}
+{"grievance_id": "GRV-00216", "quirks": []}
+{"grievance_id": "GRV-00217", "quirks": ["high_priority_cue", "two_issues"]}
+{"grievance_id": "GRV-00218", "quirks": []}
+{"grievance_id": "GRV-00219", "quirks": []}
+{"grievance_id": "GRV-00220", "quirks": ["two_issues"]}
+{"grievance_id": "GRV-00221", "quirks": []}
+{"grievance_id": "GRV-00222", "quirks": ["ocr_noise"]}
+{"grievance_id": "GRV-00223", "quirks": []}
+{"grievance_id": "GRV-00224", "quirks": []}
+{"grievance_id": "GRV-00225", "quirks": []}
+{"grievance_id": "GRV-00226", "quirks": ["high_priority_cue"]}
+{"grievance_id": "GRV-00227", "quirks": []}
+{"grievance_id": "GRV-00228", "quirks": []}
+{"grievance_id": "GRV-00229", "quirks": []}
+{"grievance_id": "GRV-00230", "quirks": ["ocr_noise"]}
+{"grievance_id": "GRV-00231", "quirks": []}
+{"grievance_id": "GRV-00232", "quirks": []}
+{"grievance_id": "GRV-00233", "quirks": []}
+{"grievance_id": "GRV-00234", "quirks": []}
+{"grievance_id": "GRV-00235", "quirks": []}
+{"grievance_id": "GRV-00236", "quirks": []}
+{"grievance_id": "GRV-00237", "quirks": []}
+{"grievance_id": "GRV-00238", "quirks": ["pii_phone"]}
+{"grievance_id": "GRV-00239", "quirks": ["high_priority_cue"]}
+{"grievance_id": "GRV-00240", "quirks": ["code_mixed"]}
+{"grievance_id": "GRV-00241", "quirks": ["ocr_noise"]}
+{"grievance_id": "GRV-00242", "quirks": ["pii_id"]}
+{"grievance_id": "GRV-00243", "quirks": ["code_mixed"]}
+{"grievance_id": "GRV-00244", "quirks": []}
+{"grievance_id": "GRV-00245", "quirks": ["two_issues"]}
+{"grievance_id": "GRV-00246", "quirks": ["high_priority_cue"]}
+{"grievance_id": "GRV-00247", "quirks": []}
+{"grievance_id": "GRV-00248", "quirks": ["two_issues", "code_mixed"]}
+{"grievance_id": "GRV-00249", "quirks": []}
+{"grievance_id": "GRV-00250", "quirks": ["high_priority_cue", "pii_id"]}
+{"grievance_id": "GRV-00251", "quirks": []}
+{"grievance_id": "GRV-00252", "quirks": []}
+{"grievance_id": "GRV-00253", "quirks": ["two_issues"]}
+{"grievance_id": "GRV-00254", "quirks": []}
+{"grievance_id": "GRV-00255", "quirks": ["high_priority_cue", "code_mixed", "pii_id"]}
+{"grievance_id": "GRV-00256", "quirks": []}
+{"grievance_id": "GRV-00257", "quirks": ["pii_phone", "ocr_noise"]}
+{"grievance_id": "GRV-00258", "quirks": ["high_priority_cue", "ocr_noise"]}
+{"grievance_id": "GRV-00259", "quirks": []}
+{"grievance_id": "GRV-00260", "quirks": ["pii_phone"]}
+{"grievance_id": "GRV-00261", "quirks": ["two_issues", "code_mixed"]}
+{"grievance_id": "GRV-00262", "quirks": ["ocr_noise"]}
+{"grievance_id": "GRV-00263", "quirks": []}
+{"grievance_id": "GRV-00264", "quirks": ["high_priority_cue"]}
+{"grievance_id": "GRV-00265", "quirks": ["high_priority_cue", "code_mixed"]}
+{"grievance_id": "GRV-00266", "quirks": ["high_priority_cue", "code_mixed", "resubmission"]}
+{"grievance_id": "GRV-00267", "quirks": ["high_priority_cue"]}
+{"grievance_id": "GRV-00268", "quirks": ["pii_phone"]}
+{"grievance_id": "GRV-00269", "quirks": []}
+{"grievance_id": "GRV-00270", "quirks": ["code_mixed"]}
+{"grievance_id": "GRV-00271", "quirks": ["high_priority_cue"]}
+{"grievance_id": "GRV-00272", "quirks": ["two_issues"]}
+{"grievance_id": "GRV-00273", "quirks": ["pii_phone"]}
+{"grievance_id": "GRV-00274", "quirks": ["high_priority_cue", "code_mixed"]}
+{"grievance_id": "GRV-00275", "quirks": ["high_priority_cue", "code_mixed", "resubmission"]}
+{"grievance_id": "GRV-00276", "quirks": ["two_issues"]}
+{"grievance_id": "GRV-00277", "quirks": []}
+{"grievance_id": "GRV-00278", "quirks": ["code_mixed"]}
+{"grievance_id": "GRV-00279", "quirks": []}
+{"grievance_id": "GRV-00280", "quirks": []}
+{"grievance_id": "GRV-00281", "quirks": ["two_issues"]}
+{"grievance_id": "GRV-00282", "quirks": []}
+{"grievance_id": "GRV-00283", "quirks": ["ocr_noise"]}
+{"grievance_id": "GRV-00284", "quirks": ["high_priority_cue"]}
+{"grievance_id": "GRV-00285", "quirks": ["pii_phone"]}
+{"grievance_id": "GRV-00286", "quirks": ["pii_phone"]}
+{"grievance_id": "GRV-00287", "quirks": ["ocr_noise"]}
+{"grievance_id": "GRV-00288", "quirks": ["code_mixed"]}
+{"grievance_id": "GRV-00289", "quirks": ["high_priority_cue", "code_mixed"]}
+{"grievance_id": "GRV-00290", "quirks": []}
+{"grievance_id": "GRV-00291", "quirks": ["two_issues"]}
+{"grievance_id": "GRV-00292", "quirks": []}
+{"grievance_id": "GRV-00293", "quirks": []}
+{"grievance_id": "GRV-00294", "quirks": ["pii_phone", "ocr_noise"]}
+{"grievance_id": "GRV-00295", "quirks": ["high_priority_cue", "pii_id"]}
+{"grievance_id": "GRV-00296", "quirks": ["high_priority_cue"]}
+{"grievance_id": "GRV-00297", "quirks": []}
+{"grievance_id": "GRV-00298", "quirks": []}
+{"grievance_id": "GRV-00299", "quirks": ["pii_id"]}
+{"grievance_id": "GRV-00300", "quirks": []}
+{"grievance_id": "GRV-00301", "quirks": []}
+{"grievance_id": "GRV-00302", "quirks": ["resubmission"]}
+{"grievance_id": "GRV-00303", "quirks": []}
+{"grievance_id": "GRV-00304", "quirks": ["code_mixed"]}
+{"grievance_id": "GRV-00305", "quirks": ["ocr_noise"]}
+{"grievance_id": "GRV-00306", "quirks": []}
+{"grievance_id": "GRV-00307", "quirks": []}
+{"grievance_id": "GRV-00308", "quirks": ["resubmission"]}
+{"grievance_id": "GRV-00309", "quirks": ["two_issues", "pii_id"]}
+{"grievance_id": "GRV-00310", "quirks": []}
+{"grievance_id": "GRV-00311", "quirks": []}
+{"grievance_id": "GRV-00312", "quirks": ["code_mixed"]}
+{"grievance_id": "GRV-00313", "quirks": []}
+{"grievance_id": "GRV-00314", "quirks": ["pii_id"]}
+{"grievance_id": "GRV-00315", "quirks": ["pii_id"]}
+{"grievance_id": "GRV-00316", "quirks": ["ocr_noise"]}
+{"grievance_id": "GRV-00317", "quirks": []}
+{"grievance_id": "GRV-00318", "quirks": []}
+{"grievance_id": "GRV-00319", "quirks": []}
+{"grievance_id": "GRV-00320", "quirks": ["ocr_noise"]}
+{"grievance_id": "GRV-00321", "quirks": []}
+{"grievance_id": "GRV-00322", "quirks": []}
+{"grievance_id": "GRV-00323", "quirks": []}
+{"grievance_id": "GRV-00324", "quirks": ["high_priority_cue", "code_mixed"]}
+{"grievance_id": "GRV-00325", "quirks": ["code_mixed", "ocr_noise"]}
+{"grievance_id": "GRV-00326", "quirks": []}
+{"grievance_id": "GRV-00327", "quirks": ["high_priority_cue"]}
+{"grievance_id": "GRV-00328", "quirks": ["high_priority_cue", "resubmission"]}
+{"grievance_id": "GRV-00329", "quirks": []}
+{"grievance_id": "GRV-00330", "quirks": []}
+{"grievance_id": "GRV-00331", "quirks": ["two_issues", "ocr_noise"]}
+{"grievance_id": "GRV-00332", "quirks": ["pii_phone", "pii_id"]}
+{"grievance_id": "GRV-00333", "quirks": ["pii_id"]}
+{"grievance_id": "GRV-00334", "quirks": ["high_priority_cue"]}
+{"grievance_id": "GRV-00335", "quirks": ["pii_phone"]}
+{"grievance_id": "GRV-00336", "quirks": []}
+{"grievance_id": "GRV-00337", "quirks": ["high_priority_cue", "ocr_noise"]}
+{"grievance_id": "GRV-00338", "quirks": ["high_priority_cue", "ocr_noise"]}
+{"grievance_id": "GRV-00339", "quirks": []}
+{"grievance_id": "GRV-00340", "quirks": ["pii_phone"]}
+{"grievance_id": "GRV-00341", "quirks": ["two_issues"]}
+{"grievance_id": "GRV-00342", "quirks": []}
+{"grievance_id": "GRV-00343", "quirks": ["ocr_noise"]}
+{"grievance_id": "GRV-00344", "quirks": ["ocr_noise"]}
+{"grievance_id": "GRV-00345", "quirks": ["ocr_noise"]}
+{"grievance_id": "GRV-00346", "quirks": []}
+{"grievance_id": "GRV-00347", "quirks": ["code_mixed"]}
+{"grievance_id": "GRV-00348", "quirks": ["high_priority_cue", "code_mixed"]}
+{"grievance_id": "GRV-00349", "quirks": []}
+{"grievance_id": "GRV-00350", "quirks": ["ocr_noise"]}
+{"grievance_id": "GRV-00351", "quirks": []}
+{"grievance_id": "GRV-00352", "quirks": []}
+{"grievance_id": "GRV-00353", "quirks": []}
+{"grievance_id": "GRV-00354", "quirks": ["code_mixed", "pii_phone"]}
+{"grievance_id": "GRV-00355", "quirks": []}
+{"grievance_id": "GRV-00356", "quirks": ["code_mixed"]}
+{"grievance_id": "GRV-00357", "quirks": ["high_priority_cue", "pii_phone", "ocr_noise"]}
+{"grievance_id": "GRV-00358", "quirks": []}
+{"grievance_id": "GRV-00359", "quirks": ["pii_phone", "pii_id"]}
+{"grievance_id": "GRV-00360", "quirks": []}
+{"grievance_id": "GRV-00361", "quirks": ["high_priority_cue"]}
+{"grievance_id": "GRV-00362", "quirks": []}
+{"grievance_id": "GRV-00363", "quirks": []}
+{"grievance_id": "GRV-00364", "quirks": ["two_issues", "pii_id"]}
+{"grievance_id": "GRV-00365", "quirks": []}
+{"grievance_id": "GRV-00366", "quirks": ["ocr_noise"]}
+{"grievance_id": "GRV-00367", "quirks": []}
+{"grievance_id": "GRV-00368", "quirks": ["ocr_noise"]}
+{"grievance_id": "GRV-00369", "quirks": ["high_priority_cue", "pii_phone"]}
+{"grievance_id": "GRV-00370", "quirks": []}
+{"grievance_id": "GRV-00371", "quirks": ["resubmission"]}
+{"grievance_id": "GRV-00372", "quirks": ["code_mixed"]}
+{"grievance_id": "GRV-00373", "quirks": ["pii_id"]}
+{"grievance_id": "GRV-00374", "quirks": ["pii_id", "resubmission"]}
+{"grievance_id": "GRV-00375", "quirks": []}
+{"grievance_id": "GRV-00376", "quirks": ["code_mixed"]}
+{"grievance_id": "GRV-00377", "quirks": ["high_priority_cue", "two_issues"]}
+{"grievance_id": "GRV-00378", "quirks": []}
+{"grievance_id": "GRV-00379", "quirks": []}
+{"grievance_id": "GRV-00380", "quirks": []}
+{"grievance_id": "GRV-00381", "quirks": ["pii_id"]}
+{"grievance_id": "GRV-00382", "quirks": []}
+{"grievance_id": "GRV-00383", "quirks": []}
+{"grievance_id": "GRV-00384", "quirks": []}
+{"grievance_id": "GRV-00385", "quirks": ["pii_phone"]}
+{"grievance_id": "GRV-00386", "quirks": ["high_priority_cue"]}
+{"grievance_id": "GRV-00387", "quirks": []}
+{"grievance_id": "GRV-00388", "quirks": ["high_priority_cue"]}
+{"grievance_id": "GRV-00389", "quirks": ["two_issues", "ocr_noise"]}
+{"grievance_id": "GRV-00390", "quirks": []}
+{"grievance_id": "GRV-00391", "quirks": ["code_mixed", "pii_phone"]}
+{"grievance_id": "GRV-00392", "quirks": ["two_issues"]}
+{"grievance_id": "GRV-00393", "quirks": ["high_priority_cue"]}
+{"grievance_id": "GRV-00394", "quirks": ["two_issues"]}
+{"grievance_id": "GRV-00395", "quirks": []}
+{"grievance_id": "GRV-00396", "quirks": ["code_mixed"]}
+{"grievance_id": "GRV-00397", "quirks": ["two_issues"]}
+{"grievance_id": "GRV-00398", "quirks": []}
+{"grievance_id": "GRV-00399", "quirks": []}
+{"grievance_id": "GRV-00400", "quirks": []}

@@ -1,0 +1,13 @@
+{
+  "baseline": {
+    "category.accuracy": 0.63,
+    "priority.accuracy": 0.95,
+    "ops.manual_triage_rate_max": 0.0
+  },
+  "local_model": {
+    "category.accuracy": 0.85,
+    "category.macro_f1": 0.83,
+    "priority.accuracy": 0.95,
+    "ops.manual_triage_rate_max": 0.03
+  }
+}
