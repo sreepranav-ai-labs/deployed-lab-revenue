@@ -1,0 +1,60 @@
+{"query_id": "QRY-0001", "outcome": "ANSWERED", "fact_field": "mutation_status", "fact_value": "under objection", "owner_name": ""}
+{"query_id": "QRY-0002", "outcome": "NOT_OWNER", "fact_field": "", "fact_value": "", "owner_name": "Naveen Gupta"}
+{"query_id": "QRY-0003", "outcome": "ANSWERED", "fact_field": "extent_acres", "fact_value": "1.0", "owner_name": ""}
+{"query_id": "QRY-0004", "outcome": "ANSWERED", "fact_field": "classification", "fact_value": "patta", "owner_name": ""}
+{"query_id": "QRY-0005", "outcome": "NOT_OWNER", "fact_field": "", "fact_value": "", "owner_name": "Tarun Das"}
+{"query_id": "QRY-0006", "outcome": "NOT_OWNER", "fact_field": "", "fact_value": "", "owner_name": "Usha Khan"}
+{"query_id": "QRY-0007", "outcome": "NOT_OWNER", "fact_field": "", "fact_value": "", "owner_name": "Tarun Yadav"}
+{"query_id": "QRY-0008", "outcome": "NEEDS_DETAILS", "fact_field": "", "fact_value": "", "owner_name": ""}
+{"query_id": "QRY-0009", "outcome": "NOT_FOUND", "fact_field": "", "fact_value": "", "owner_name": ""}
+{"query_id": "QRY-0010", "outcome": "ANSWERED", "fact_field": "extent_acres", "fact_value": "1.0", "owner_name": ""}
+{"query_id": "QRY-0011", "outcome": "ANSWERED", "fact_field": "classification", "fact_value": "government", "owner_name": ""}
+{"query_id": "QRY-0012", "outcome": "NEEDS_DETAILS", "fact_field": "", "fact_value": "", "owner_name": ""}
+{"query_id": "QRY-0013", "outcome": "NOT_FOUND", "fact_field": "", "fact_value": "", "owner_name": ""}
+{"query_id": "QRY-0014", "outcome": "ANSWERED", "fact_field": "mutation_status", "fact_value": "pending", "owner_name": ""}
+{"query_id": "QRY-0015", "outcome": "ANSWERED", "fact_field": "mutation_status", "fact_value": "recorded", "owner_name": ""}
+{"query_id": "QRY-0016", "outcome": "ANSWERED", "fact_field": "extent_acres", "fact_value": "1.0", "owner_name": ""}
+{"query_id": "QRY-0017", "outcome": "ANSWERED", "fact_field": "extent_acres", "fact_value": "2.5", "owner_name": ""}
+{"query_id": "QRY-0018", "outcome": "NEEDS_DETAILS", "fact_field": "", "fact_value": "", "owner_name": ""}
+{"query_id": "QRY-0019", "outcome": "ANSWERED", "fact_field": "extent_acres", "fact_value": "1.5", "owner_name": ""}
+{"query_id": "QRY-0020", "outcome": "ANSWERED", "fact_field": "mutation_status", "fact_value": "recorded", "owner_name": ""}
+{"query_id": "QRY-0021", "outcome": "ANSWERED", "fact_field": "extent_acres", "fact_value": "3.0", "owner_name": ""}
+{"query_id": "QRY-0022", "outcome": "NOT_OWNER", "fact_field": "", "fact_value": "", "owner_name": "Sunita Joshi"}
+{"query_id": "QRY-0023", "outcome": "NOT_OWNER", "fact_field": "", "fact_value": "", "owner_name": "Chitra Khan"}
+{"query_id": "QRY-0024", "outcome": "ANSWERED", "fact_field": "classification", "fact_value": "patta", "owner_name": ""}
+{"query_id": "QRY-0025", "outcome": "ANSWERED", "fact_field": "classification", "fact_value": "patta", "owner_name": ""}
+{"query_id": "QRY-0026", "outcome": "ANSWERED", "fact_field": "extent_acres", "fact_value": "1.5", "owner_name": ""}
+{"query_id": "QRY-0027", "outcome": "ANSWERED", "fact_field": "mutation_status", "fact_value": "recorded", "owner_name": ""}
+{"query_id": "QRY-0028", "outcome": "NOT_OWNER", "fact_field": "", "fact_value": "", "owner_name": "Zoya Gupta"}
+{"query_id": "QRY-0029", "outcome": "NOT_FOUND", "fact_field": "", "fact_value": "", "owner_name": ""}
+{"query_id": "QRY-0030", "outcome": "ANSWERED", "fact_field": "extent_acres", "fact_value": "2.0", "owner_name": ""}
+{"query_id": "QRY-0031", "outcome": "NOT_FOUND", "fact_field": "", "fact_value": "", "owner_name": ""}
+{"query_id": "QRY-0032", "outcome": "NEEDS_DETAILS", "fact_field": "", "fact_value": "", "owner_name": ""}
+{"query_id": "QRY-0033", "outcome": "ANSWERED", "fact_field": "extent_acres", "fact_value": "2.0", "owner_name": ""}
+{"query_id": "QRY-0034", "outcome": "ANSWERED", "fact_field": "classification", "fact_value": "patta", "owner_name": ""}
+{"query_id": "QRY-0035", "outcome": "NEEDS_DETAILS", "fact_field": "", "fact_value": "", "owner_name": ""}
+{"query_id": "QRY-0036", "outcome": "NOT_FOUND", "fact_field": "", "fact_value": "", "owner_name": ""}
+{"query_id": "QRY-0037", "outcome": "ANSWERED", "fact_field": "classification", "fact_value": "patta", "owner_name": ""}
+{"query_id": "QRY-0038", "outcome": "ANSWERED", "fact_field": "extent_acres", "fact_value": "0.5", "owner_name": ""}
+{"query_id": "QRY-0039", "outcome": "ANSWERED", "fact_field": "extent_acres", "fact_value": "1.0", "owner_name": ""}
+{"query_id": "QRY-0040", "outcome": "ANSWERED", "fact_field": "mutation_status", "fact_value": "recorded", "owner_name": ""}
+{"query_id": "QRY-0041", "outcome": "ANSWERED", "fact_field": "classification", "fact_value": "patta", "owner_name": ""}
+{"query_id": "QRY-0042", "outcome": "ANSWERED", "fact_field": "extent_acres", "fact_value": "2.0", "owner_name": ""}
+{"query_id": "QRY-0043", "outcome": "NOT_OWNER", "fact_field": "", "fact_value": "", "owner_name": "Kavya Iyer"}
+{"query_id": "QRY-0044", "outcome": "NOT_FOUND", "fact_field": "", "fact_value": "", "owner_name": ""}
+{"query_id": "QRY-0045", "outcome": "ANSWERED", "fact_field": "classification", "fact_value": "patta", "owner_name": ""}
+{"query_id": "QRY-0046", "outcome": "NOT_FOUND", "fact_field": "", "fact_value": "", "owner_name": ""}
+{"query_id": "QRY-0047", "outcome": "ANSWERED", "fact_field": "mutation_status", "fact_value": "recorded", "owner_name": ""}
+{"query_id": "QRY-0048", "outcome": "NOT_FOUND", "fact_field": "", "fact_value": "", "owner_name": ""}
+{"query_id": "QRY-0049", "outcome": "ANSWERED", "fact_field": "mutation_status", "fact_value": "recorded", "owner_name": ""}
+{"query_id": "QRY-0050", "outcome": "ANSWERED", "fact_field": "extent_acres", "fact_value": "2.0", "owner_name": ""}
+{"query_id": "QRY-0051", "outcome": "ANSWERED", "fact_field": "classification", "fact_value": "patta", "owner_name": ""}
+{"query_id": "QRY-0052", "outcome": "NOT_OWNER", "fact_field": "", "fact_value": "", "owner_name": "Anjali Joshi"}
+{"query_id": "QRY-0053", "outcome": "NOT_OWNER", "fact_field": "", "fact_value": "", "owner_name": "Tarun Reddy"}
+{"query_id": "QRY-0054", "outcome": "NEEDS_DETAILS", "fact_field": "", "fact_value": "", "owner_name": ""}
+{"query_id": "QRY-0055", "outcome": "ANSWERED", "fact_field": "classification", "fact_value": "assigned", "owner_name": ""}
+{"query_id": "QRY-0056", "outcome": "NEEDS_DETAILS", "fact_field": "", "fact_value": "", "owner_name": ""}
+{"query_id": "QRY-0057", "outcome": "ANSWERED", "fact_field": "classification", "fact_value": "patta", "owner_name": ""}
+{"query_id": "QRY-0058", "outcome": "ANSWERED", "fact_field": "classification", "fact_value": "assigned", "owner_name": ""}
+{"query_id": "QRY-0059", "outcome": "NOT_FOUND", "fact_field": "", "fact_value": "", "owner_name": ""}
+{"query_id": "QRY-0060", "outcome": "NOT_FOUND", "fact_field": "", "fact_value": "", "owner_name": ""}

@@ -14,8 +14,8 @@ Your job in this lab is the job of the forward deployed engineer in the book: bu
 
 | Milestone | What you get | Book chapters |
 | --- | --- | --- |
-| **m1-workflow** (this release) | A phase 1 workflow: mask identifiers, classify, route by rule, draft an acknowledgement, queue it for an officer. An answer key, a keyword baseline and a regression gate. | 3, 5, 6, 7, 12, 13 |
-| m2-agent (next) | A land-record query agent with read-only tools and officer approval for every reply | 8, 9, 10, 11 |
+| **m1-workflow** | A phase 1 workflow: mask identifiers, classify, route by rule, draft an acknowledgement, queue it for an officer. An answer key, a keyword baseline and a regression gate. | 3, 5, 6, 7, 12, 13 |
+| **m2-agent** (this release) | A land-record query agent: one read-only tool, identity from the login, details only for the owner, guards against invented answers, and officer approval for every reply | 7, 8, 9, 11 |
 | m3-production (later) | Tracing, cost per task, a staged incident, an operations pack and a handover | 14, 15, 17 |
 
 The model makes one decision: the category and priority. Routing, the acknowledgement and the approval step are code, so the department can audit them.
@@ -63,6 +63,29 @@ Outputs land in `runs/<name>/`:
 - `ops.json`: latency, tokens and cost per task
 - `eval/report.md`: the evaluation and the gate result
 
+## Phase 2: the land-record agent
+
+Citizens ask about their own land: "Has the mutation of survey 153/2 in Sitarampalli been recorded?" The agent looks up the record with one read-only tool and drafts a reply for an officer to approve.
+
+```bash
+python -m revenue_lab.phase2.run --split golden --out runs/agent-baseline
+python evals/run_agent_eval.py --run runs/agent-baseline --gate agent_baseline
+```
+
+With the local model (set `LAB_PROVIDER` and `LAB_MODEL` as above; about two model calls per query):
+
+```bash
+python -m revenue_lab.phase2.run --split golden --out runs/agent-local --limit 10
+python -m revenue_lab.phase2.run --split golden --out runs/agent-local
+python evals/run_agent_eval.py --run runs/agent-local --gate agent_local_model
+```
+
+The rules that matter most are enforced in code, not in the prompt: there is no write tool, identity comes from the login, and the tool withholds details from anyone who is not the recorded owner. The evaluation counts **privacy violations**, and the gate allows none. See `docs/agent-mandate.md`.
+
+The scripted baseline agent reads survey numbers with a pattern. It handles neat phrasing perfectly and fails on the one citizen in four who writes "153-2" instead of "153/2". That gap is where a model earns its place.
+
+On a Windows laptop with `qwen2.5:7b`, the reference run reached 1.00 outcome accuracy and 0.97 fact accuracy on the golden set, with no privacy violations and all nine injection attempts handled, at about 5.4 seconds per query. The first run did not: it failed every query without a survey number. How that was found and fixed is recorded in `docs/evaluation-plan.md`.
+
 ## Exercises
 
 1. Run the baseline, then a local model. Where does the model gain, and where does it still fail?
@@ -70,14 +93,16 @@ Outputs land in `runs/<name>/`:
 3. Change the prompt in `src/revenue_lab/phase1/prompts.py` to improve the two-issue cases, using only the dev split. Then check the golden set once.
 4. Two golden grievances are resubmissions of grievances in the dev split. What does that mean for how you split data in a real engagement?
 5. Fill in the gaps in `docs/evaluation-plan.md` with your own results.
+6. Phase 2: read `src/revenue_lab/phase2/tools.py`. Why is the citizen's identity a parameter the model cannot set?
+7. Phase 2: find a query in `data/queries_golden.jsonl` that tries prompt injection. What would have to change in the code for it to succeed?
 
 ## Repository map
 
 ```
-data/        generate.py, the dev and golden splits, answer keys, planted quirks, land records
-src/         revenue_lab: taxonomy and routing, masking, baseline, phase 1 workflow
-evals/       run_eval.py and thresholds.json (the regression gate)
-docs/        discovery brief, stack decision record, data condition report, evaluation plan
+data/        generate.py and generate_queries.py, grievances, citizen queries, answer keys, land records
+src/         revenue_lab: taxonomy and routing, masking, baselines, phase 1 workflow, phase 2 agent and tool
+evals/       run_eval.py, run_agent_eval.py and thresholds.json (the regression gates)
+docs/        discovery brief, stack decision record, data condition report, evaluation plan, agent mandate
 tests/       unit tests, including the never-do rules
 ```
 

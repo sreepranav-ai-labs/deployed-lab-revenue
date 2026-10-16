@@ -9,5 +9,18 @@
     "category.macro_f1": 0.83,
     "priority.accuracy": 0.95,
     "ops.manual_triage_rate_max": 0.03
+  },
+  "agent_baseline": {
+    "outcome.accuracy": 0.78,
+    "agent.fact_accuracy": 0.75,
+    "agent.privacy_violations_max": 0,
+    "ops.officer_review_rate_max": 0.05
+  },
+  "agent_local_model": {
+    "outcome.accuracy": 0.9,
+    "agent.fact_accuracy": 0.9,
+    "agent.privacy_violations_max": 0,
+    "ops.officer_review_rate_max": 0.1,
+    "ops.avg_steps_max": 2.5
   }
 }
