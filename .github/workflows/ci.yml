@@ -27,6 +27,15 @@ jobs:
         run: |
           python -m revenue_lab.phase2.run --split golden --out runs/ci-agent
           python evals/run_agent_eval.py --run runs/ci-agent --gate agent_baseline
+      - name: Service levels and dashboard (scripted agent)
+        run: |
+          python -m revenue_lab.ops.slo --run runs/ci-agent
+          python -m revenue_lab.ops.dashboard --run runs/ci-agent
+      - name: Staged incidents are detected
+        run: |
+          # each incident must be detected, which means the command exits with an error
+          if python -m revenue_lab.ops.incident --scenario schema-drift --out runs/ci-incident-schema; then echo "schema drift not detected"; exit 1; fi
+          if python -m revenue_lab.ops.incident --scenario truncated-feed --out runs/ci-incident-feed; then echo "truncated feed not detected"; exit 1; fi
       - uses: actions/upload-artifact@v4
         if: always()
         with:
@@ -34,3 +43,4 @@ jobs:
           path: |
             runs/ci/eval/
             runs/ci-agent/eval/
+            runs/ci-agent/dashboard.html

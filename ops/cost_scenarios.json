@@ -1,0 +1,18 @@
+{
+  "_about": "Monthly cost projection for the dashboard (Chapter 14, AI FinOps). Prices are per 1,000 tokens. The hosted price below is ILLUSTRATIVE ONLY: replace it with the current list price of the provider you are comparing, and note the date you checked.",
+  "monthly_queries": 20000,
+  "scenarios": [
+    {
+      "name": "Local open-weight model on department hardware",
+      "price_in_per_1k": 0,
+      "price_out_per_1k": 0,
+      "note": "No per-call fee. Hardware, power and support are real costs not shown here."
+    },
+    {
+      "name": "Hosted model (illustrative price)",
+      "price_in_per_1k": 0.0005,
+      "price_out_per_1k": 0.0015,
+      "note": "Illustrative only. Replace with a current list price before using this number."
+    }
+  ]
+}

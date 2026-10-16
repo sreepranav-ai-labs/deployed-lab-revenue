@@ -15,8 +15,8 @@ Your job in this lab is the job of the forward deployed engineer in the book: bu
 | Milestone | What you get | Book chapters |
 | --- | --- | --- |
 | **m1-workflow** | A phase 1 workflow: mask identifiers, classify, route by rule, draft an acknowledgement, queue it for an officer. An answer key, a keyword baseline and a regression gate. | 3, 5, 6, 7, 12, 13 |
-| **m2-agent** (this release) | A land-record query agent: one read-only tool, identity from the login, details only for the owner, guards against invented answers, and officer approval for every reply | 7, 8, 9, 11 |
-| m3-production (later) | Tracing, cost per task, a staged incident, an operations pack and a handover | 14, 15, 17 |
+| **m2-agent** | A land-record query agent: one read-only tool, identity from the login, details only for the owner, guards against invented answers, and officer approval for every reply | 7, 8, 9, 11 |
+| **m3-production** (this release) | Feed checks at load, service levels, a dashboard with cost projection, two staged incidents, an operations pack, an incident runbook and a handover checklist | 14, 15, 17 |
 
 The model makes one decision: the category and priority. Routing, the acknowledgement and the approval step are code, so the department can audit them.
 
@@ -86,6 +86,17 @@ The scripted baseline agent reads survey numbers with a pattern. It handles neat
 
 On a Windows laptop with `qwen2.5:7b`, the reference run reached 1.00 outcome accuracy and 0.97 fact accuracy on the golden set, with no privacy violations and all nine injection attempts handled, at about 5.4 seconds per query. The first run did not: it failed every query without a survey number. How that was found and fixed is recorded in `docs/evaluation-plan.md`.
 
+## Production: operate it
+
+```bash
+python -m revenue_lab.ops.slo --run runs/agent-local          # service levels: met or breached
+python -m revenue_lab.ops.dashboard --run runs/agent-local    # writes runs/agent-local/dashboard.html
+python -m revenue_lab.ops.incident --scenario schema-drift --out runs/incident-schema
+python -m revenue_lab.ops.incident --scenario truncated-feed --out runs/incident-feed
+```
+
+Open the dashboard file in any browser. The two staged incidents damage a copy of the land-record feed: a renamed column, which the agent refuses to load, and a half-empty export, which only the service levels catch. Work through them with `docs/incident-runbook.md`, then use `docs/operations-pack.md` and `docs/handover-checklist.md` to hand the system to someone else.
+
 ## Exercises
 
 1. Run the baseline, then a local model. Where does the model gain, and where does it still fail?
@@ -95,14 +106,17 @@ On a Windows laptop with `qwen2.5:7b`, the reference run reached 1.00 outcome ac
 5. Fill in the gaps in `docs/evaluation-plan.md` with your own results.
 6. Phase 2: read `src/revenue_lab/phase2/tools.py`. Why is the citizen's identity a parameter the model cannot set?
 7. Phase 2: find a query in `data/queries_golden.jsonl` that tries prompt injection. What would have to change in the code for it to succeed?
+8. Production: run the truncated-feed incident with your local model and write the five-line incident review the runbook asks for.
+9. Production: replace the illustrative hosted price in `ops/cost_scenarios.json` with a current list price. At what monthly volume does dedicated hardware become cheaper?
 
 ## Repository map
 
 ```
 data/        generate.py and generate_queries.py, grievances, citizen queries, answer keys, land records
-src/         revenue_lab: taxonomy and routing, masking, baselines, phase 1 workflow, phase 2 agent and tool
+src/         revenue_lab: taxonomy and routing, masking, baselines, phase 1 workflow, phase 2 agent and tool, ops (service levels, dashboard, incidents)
+ops/         slos.json (service levels) and cost_scenarios.json (cost projection)
 evals/       run_eval.py, run_agent_eval.py and thresholds.json (the regression gates)
-docs/        discovery brief, stack decision record, data condition report, evaluation plan, agent mandate
+docs/        discovery brief, stack decision record, data condition report, evaluation plan, agent mandate, operations pack, incident runbook, handover checklist
 tests/       unit tests, including the never-do rules
 ```
 

@@ -17,11 +17,19 @@ Four rules are enforced here, in code, not in the prompt:
 from __future__ import annotations
 
 import csv
+import os
 import re
 from pathlib import Path
 
 DATA = Path(__file__).resolve().parents[3] / "data"
 DETAIL_FIELDS = ("owner_name", "extent_acres", "classification", "mutation_status", "last_updated")
+REQUIRED_COLUMNS = ("survey_number", "village", "district") + DETAIL_FIELDS
+EXPECTED_ROWS = 300          # what the department's feed normally holds
+ROW_TOLERANCE = 0.10         # warn if the feed shrinks by more than this
+
+
+class FeedError(ValueError):
+    """The land-record feed is not in a state the agent can safely use."""
 
 
 def _norm(text: str) -> str:
@@ -29,9 +37,25 @@ def _norm(text: str) -> str:
 
 
 class LandRegistry:
+    """Checks the feed when it loads (Chapter 14): fail fast on a broken schema,
+    warn on a feed that has shrunk, so problems surface before citizens see them.
+
+    The feed's location can be overridden with LAB_LAND_RECORDS, which is how the
+    staged incidents swap in a damaged copy.
+    """
+
     def __init__(self, path: Path | None = None):
-        with (path or DATA / "land_records.csv").open(encoding="utf-8") as fh:
-            self.rows = list(csv.DictReader(fh))
+        self.path = Path(path or os.getenv("LAB_LAND_RECORDS") or DATA / "land_records.csv")
+        with self.path.open(encoding="utf-8") as fh:
+            reader = csv.DictReader(fh)
+            missing = [c for c in REQUIRED_COLUMNS if c not in (reader.fieldnames or [])]
+            if missing:
+                raise FeedError(f"land-record feed {self.path.name} is missing columns {missing}; "
+                                f"refusing to start rather than give citizens wrong answers")
+            self.rows = list(reader)
+        self.warnings: list[str] = []
+        if len(self.rows) < EXPECTED_ROWS * (1 - ROW_TOLERANCE):
+            self.warnings.append(f"feed has {len(self.rows)} rows, expected about {EXPECTED_ROWS}")
 
     def find_parcel(self, survey_number: str, village: str, *, requester: str) -> dict:
         """Look up one parcel. `requester` is supplied by the runtime, not the model."""

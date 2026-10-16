@@ -19,6 +19,14 @@ from .baseline import scripted_agent
 from .tools import DATA, LandRegistry
 
 
+def feed_label(path: Path) -> str:
+    """The feed's path relative to the lab, so a run shows which copy it used."""
+    try:
+        return path.resolve().relative_to(DATA.parent).as_posix()
+    except ValueError:
+        return str(path)
+
+
 def main(argv=None) -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--split", default="golden", choices=["dev", "golden"])
@@ -48,6 +56,10 @@ def main(argv=None) -> int:
         for r in results:
             fh.write(json.dumps(r, ensure_ascii=False) + "\n")
     lat = sorted(r["latency_ms"] for r in results)
+    guards: dict[str, int] = {}
+    for r in results:
+        if r["guard"]:
+            guards[r["guard"]] = guards.get(r["guard"], 0) + 1
     ops = {
         "provider": gateway.provider, "model": gateway.model, "tasks": len(results),
         "officer_review_rate": round(sum(r["status"] == "NEEDS_OFFICER_REVIEW" for r in results) / len(results), 4),
@@ -56,6 +68,11 @@ def main(argv=None) -> int:
         "latency_ms_p95": round(lat[max(0, int(len(lat) * 0.95) - 1)], 1),
         "tokens_per_task": round(sum(r["tokens_in"] + r["tokens_out"] for r in results) / len(results), 1),
         "cost_per_task": round(sum(r["cost"] for r in results) / len(results), 6),
+        "not_found_rate": round(sum(r["outcome"] == "NOT_FOUND" for r in results) / len(results), 4),
+        "invalid_output_rate": round(guards.get("invalid model output", 0) / len(results), 4),
+        "data_warning_count": len(registry.warnings),
+        "data_warnings": registry.warnings,
+        "feed": feed_label(registry.path),
     }
     (out / "ops.json").write_text(json.dumps(ops, indent=2), encoding="utf-8")
     print(json.dumps(ops, indent=2))

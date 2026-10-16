@@ -1,0 +1,10 @@
+{
+  "_about": "Service levels for the land-record agent (Chapter 14). Keys ending in _max are upper limits. Agreed with the grievance cell head; change only with their approval.",
+  "agent": {
+    "ops.latency_ms_p95_max": 8000,
+    "ops.officer_review_rate_max": 0.10,
+    "ops.invalid_output_rate_max": 0.05,
+    "ops.not_found_rate_max": 0.20,
+    "ops.data_warning_count_max": 0
+  }
+}
