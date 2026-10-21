@@ -120,6 +120,10 @@ docs/        discovery brief, stack decision record, data condition report, eval
 tests/       unit tests, including the never-do rules
 ```
 
+## Running elsewhere
+
+The State Revenue Department runs this system in its own data centre, so the lab is on-premises by design. To serve the model from a shared server instead of a laptop, point the gateway at any OpenAI-compatible server such as vLLM (`LAB_PROVIDER=openai_compatible`, `LAB_BASE_URL`). The kit's [cloud paths guide](https://github.com/sreepranav-ai-labs/deployed-lab-kit/blob/main/docs/cloud-paths.md) shows the same settings for hosted models on Azure, AWS, Google Cloud, Snowflake and Databricks; those settings are not yet tested with this lab.
+
 ## Licences
 
 Code: MIT (`LICENSE`). Documentation and synthetic data: Creative Commons Attribution 4.0 (CC BY 4.0). All data is synthetic; names, places and identifiers are invented, and identifier formats are deliberately invalid.
