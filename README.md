@@ -1,6 +1,6 @@
 # State Revenue Department lab
 
-A companion lab for *Deployed: How Forward Deployed Engineers Take Frontier AI Into Production* by Venkata Ramana Sudhakar Polavarapu (Sree Pranav Press). Part of [Sree Pranav AI Labs](https://github.com/sreepranav-ai-labs).
+A companion lab for *Deployed: How Forward Deployed Engineers Take Frontier AI Into Production* by Venkata Ramana Sudhakar Polavarapu. Part of [Sree Pranav AI Labs](https://github.com/sreepranav-ai-labs).
 
 ## The situation
 
